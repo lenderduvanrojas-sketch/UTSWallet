@@ -8,6 +8,7 @@ Proyecto del curso de Programación Orientada a Objetos - UTS 2026.
 
 - Johan Steven Barbosa Valencia
 - Lennder Duvan Rojas
+- Prof Julian Santoyo 
 
 ## Funcionalidades
 
