@@ -1,0 +1,12 @@
+# Archivos que genera NetBeans al compilar
+build/
+dist/
+nbproject/private/
+*.class
+
+# Datos del programa (tienen usuarios y contrasenas de prueba)
+cuentas.txt
+movimientos.txt
+novedades.txt
+inscripciones.txt
+historial_*.txt
